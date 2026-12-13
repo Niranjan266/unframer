@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://framer.niranjand.in/sitemap.xml
