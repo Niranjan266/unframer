@@ -2,7 +2,7 @@
 
 **Export your published Framer site to portable, framework-free HTML and CSS** that runs on any static host, opens straight from disk, and keeps its entry animations without a JavaScript runtime.
 
-[Live web app](https://unframer-dun.vercel.app) · [Case study](https://www.niranjand.in/projects/unframer) · [Security notes](SECURITY.md) · [Contributing](CONTRIBUTING.md)
+[Live web app](https://framer.niranjand.in) · [Case study](https://www.niranjand.in/projects/unframer) · [Security notes](SECURITY.md) · [Contributing](CONTRIBUTING.md)
 
 ![The Unframer web app: paste a site address and run the export](docs/screenshots/web-ui.png)
 

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://unframer-dun.vercel.app/sitemap.xml
+Sitemap: https://framer.niranjand.in/sitemap.xml
